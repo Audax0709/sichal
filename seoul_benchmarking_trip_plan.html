@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>서울 1박 2일 벤치마킹 출장 계획서</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1f2328; --muted:#656d76; --accent:#0969da;
+    --border:#d0d7de; --soft:#f6f8fa; --code:#eaeef2; --success:#1a7f37;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",Helvetica,Arial,sans-serif;
+    color:var(--fg); background:var(--bg); line-height:1.6;
+  }
+  .page{max-width:900px; margin:0 auto; padding:48px 32px 80px}
+  header.hero{
+    border-bottom:1px solid var(--border); padding-bottom:24px; margin-bottom:32px;
+  }
+  header.hero .eyebrow{color:var(--muted); font-size:14px; letter-spacing:.02em}
+  header.hero h1{font-size:32px; margin:8px 0 12px; line-height:1.25}
+  header.hero .meta{display:flex; flex-wrap:wrap; gap:8px 12px; color:var(--muted); font-size:14px}
+  header.hero .meta .badge{
+    background:var(--soft); border:1px solid var(--border); border-radius:999px;
+    padding:2px 10px; font-size:12px; color:var(--fg);
+  }
+  h2{
+    font-size:22px; margin:40px 0 12px; padding-bottom:8px;
+    border-bottom:1px solid var(--border);
+  }
+  h3{font-size:17px; margin:24px 0 8px}
+  p{margin:8px 0}
+  ul, ol{padding-left:22px}
+  table{
+    width:100%; border-collapse:collapse; margin:12px 0 4px;
+    font-size:14px; background:#fff;
+  }
+  th, td{border:1px solid var(--border); padding:8px 10px; text-align:left; vertical-align:top}
+  th{background:var(--soft); font-weight:600}
+  tr:nth-child(even) td{background:#fbfcfd}
+  .callout{
+    border-left:4px solid var(--accent); background:#ddf4ff33;
+    padding:12px 16px; margin:12px 0; border-radius:4px;
+  }
+  .callout.success{border-left-color:var(--success); background:#dafbe133}
+  code, kbd{
+    background:var(--code); padding:2px 6px; border-radius:4px; font-size:13px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  .toc{
+    background:var(--soft); border:1px solid var(--border); border-radius:6px;
+    padding:16px 20px; margin:0 0 32px;
+  }
+  .toc h4{margin:0 0 8px; font-size:14px; color:var(--muted); letter-spacing:.02em}
+  .toc ol{margin:0; padding-left:20px}
+  .toc a{color:var(--accent); text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+  .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+  @media (max-width:700px){ .grid-2{grid-template-columns:1fr} .page{padding:24px 16px 56px} header.hero h1{font-size:24px} }
+  .card{
+    border:1px solid var(--border); border-radius:6px; padding:16px; background:#fff;
+  }
+  .card h3{margin-top:0}
+  footer.sitefoot{
+    margin-top:64px; padding-top:16px; border-top:1px solid var(--border);
+    color:var(--muted); font-size:13px; text-align:center;
+  }
+  .time{white-space:nowrap; font-variant-numeric:tabular-nums; color:var(--muted)}
+  .pill{
+    display:inline-block; font-size:12px; padding:1px 8px; border-radius:999px;
+    background:#ddf4ff; color:#0969da; border:1px solid #80ccff;
+  }
+  .pill.go{background:#dafbe1;color:#1a7f37;border-color:#4ac26b}
+  .pill.back{background:#ffebe9;color:#cf222e;border-color:#ff8182}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="hero">
+  <div class="eyebrow">OUT-OF-OFFICE TRIP PLAN · v1.0</div>
+  <h1>서울 1박 2일 벤치마킹 출장 계획서</h1>
+  <p style="margin:4px 0 12px; color:var(--muted)">
+    문화예술 콘텐츠·시설 및 국가유산 등 우수사례 벤치마킹 추진계획
+  </p>
+  <div class="meta">
+    <span class="badge">📅 2026-12-23(수) ~ 12-24(목)</span>
+    <span class="badge">👥 4명</span>
+    <span class="badge">✈ 제주 → 서울(김포)</span>
+    <span class="badge">🏷 1박 2일</span>
+  </div>
+</header>
+
+<nav class="toc">
+  <h4>목차</h4>
+  <ol>
+    <li><a href="#overview">1. 출장 개요</a></li>
+    <li><a href="#flight">2. 항공권</a></li>
+    <li><a href="#hotel">3. 숙소</a></li>
+    <li><a href="#schedule">4. 세부 일정</a></li>
+    <li><a href="#targets">5. 벤치마킹 대상 및 포인트</a></li>
+    <li><a href="#budget">6. 예산(안)</a></li>
+    <li><a href="#deliverable">7. 산출물 및 사후 조치</a></li>
+  </ol>
+</nav>
+
+<section id="overview">
+  <h2>1. 출장 개요</h2>
+  <table>
+    <tr><th style="width:140px">목적</th><td>문화예술 콘텐츠·시설 및 국가유산 운영 우수사례 벤치마킹을 통한 자체 사업 개선안 도출</td></tr>
+    <tr><th>기간</th><td>2026. 12. 23.(수) ~ 12. 24.(목) / 1박 2일</td></tr>
+    <tr><th>장소</th><td>서울특별시 (세종문화회관, 종묘, 서울역사박물관)</td></tr>
+    <tr><th>인원</th><td>총 4명 <span style="color:var(--muted)">(※ 명단은 확정 후 기재)</span></td></tr>
+    <tr><th>교통</th><td>항공(제주 ↔ 김포) + 서울 시내 대중교통 · 도보</td></tr>
+    <tr><th>기대효과</th>
+      <td>
+        <ul style="margin:4px 0">
+          <li>공공 문화시설의 전시·공연 기획 운영방식 현장 확인</li>
+          <li>국가유산(세계유산) 해설·관람동선·관람객 서비스 사례 수집</li>
+          <li>도심형 역사박물관의 상설·기획전 콘텐츠 구성 방식 파악</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+</section>
+
+<section id="flight">
+  <h2>2. 항공권</h2>
+  <div class="callout">
+    <strong>예약 원칙</strong> · 출발 1주 전까지 확정, 4인 동일편 기준. 아래 시간대는 <em>표준 권장안</em>이며, 실제 요금·좌석 상황에 따라 ±1시간 범위에서 조정합니다.
+  </div>
+  <table>
+    <thead>
+      <tr><th>구분</th><th>일자</th><th>시간</th><th>구간</th><th>소요</th><th>비고</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="pill go">출국</span></td>
+        <td>12. 23.(수)</td>
+        <td class="time">07:30 → 08:35</td>
+        <td>제주(CJU) → 김포(GMP)</td>
+        <td>약 1시간 05분</td>
+        <td>오전 일정 확보를 위한 조조편</td>
+      </tr>
+      <tr>
+        <td><span class="pill back">귀국</span></td>
+        <td>12. 24.(목)</td>
+        <td class="time">19:30 → 20:35</td>
+        <td>김포(GMP) → 제주(CJU)</td>
+        <td>약 1시간 05분</td>
+        <td>박물관 관람 종료 후 이동 여유 확보</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>예약 시 체크리스트</h3>
+  <ul>
+    <li>동일 항공편 4석 확보 가능 여부(불가 시 분리 발권)</li>
+    <li>수하물 규정(출장 자료·카메라 장비 포함 여부)</li>
+    <li>김포공항 도착 후 지하철 <code>5호선 → 광화문/시청</code> 환승 동선 사전 공유</li>
+    <li>출장비 규정상 할인/특가 좌석 우선 예매</li>
+  </ul>
+</section>
+
+<section id="hotel">
+  <h2>3. 숙소</h2>
+  <div class="callout success">
+    <strong>입지 전략</strong> · 세종문화회관 · 서울역사박물관과 도보 10분 내, 종묘(종로)까지 지하철 10분 이내인 <strong>광화문·시청·종로 권역</strong>을 1순위로 선정합니다.
+  </div>
+  <table>
+    <thead>
+      <tr><th>항목</th><th>내용</th></tr>
+    </thead>
+    <tbody>
+      <tr><th style="width:140px">체크인</th><td>12. 23.(수) 15:00 이후 / 짐 선보관 요청(오전 일정 고려)</td></tr>
+      <tr><th>체크아웃</th><td>12. 24.(목) 11:00 이전 / 캐리어 프런트 보관 후 오후 일정 진행</td></tr>
+      <tr><th>객실 구성</th><td>2인 1실 × 2실 (총 4인) <span style="color:var(--muted)">※ 규정에 따라 조정</span></td></tr>
+      <tr><th>권장 권역</th>
+        <td>
+          <ul style="margin:4px 0">
+            <li>① 광화문·시청 (예: 포시즌스 서울, 코트야드 광화문, 나인트리 프리미어 동대문/종로 계열)</li>
+            <li>② 종로·인사동 (예: 호텔 더 디자이너스 종로, 크라운파크호텔 종로)</li>
+            <li>③ 서울역·을지로 (김포 접근 양호, 지하철 5·1호선)</li>
+          </ul>
+          ※ 구체 호텔은 출장 규정 단가 및 공실 확인 후 확정
+        </td>
+      </tr>
+      <tr><th>선정 기준</th>
+        <td>① 방문지와의 접근성(도보·지하철 15분 이내)<br>
+            ② 조식 포함 또는 조식 가능 식당 인접<br>
+            ③ 짐 보관·얼리체크인 가능 여부<br>
+            ④ 1인 1박 출장비 한도 준수
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="schedule">
+  <h2>4. 세부 일정</h2>
+
+  <h3>Day 1 · 12월 23일 (수) — 세종문화회관 · 서울역사박물관</h3>
+  <table>
+    <thead>
+      <tr><th style="width:120px">시간</th><th>장소</th><th>내용</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="time">06:30</td><td>제주공항</td><td>탑승 수속 및 미팅</td></tr>
+      <tr><td class="time">07:30 ~ 08:35</td><td>제주 → 김포</td><td>항공 이동</td></tr>
+      <tr><td class="time">08:35 ~ 09:40</td><td>김포공항 → 광화문</td><td>지하철 5호선(약 30분) · 짐 캐리</td></tr>
+      <tr><td class="time">09:40 ~ 10:00</td><td>숙소</td><td>프런트 수하물 보관, 자료 정리</td></tr>
+      <tr><td class="time">10:00 ~ 12:30</td><td><strong>세종문화회관</strong></td>
+        <td>
+          · 공연장·전시장 운영 현황 브리핑(요청 시)<br>
+          · 미술관(세종미술관) 기획전 관람<br>
+          · 공연 홍보·티켓 운영·멤버십 체계 벤치마킹
+        </td></tr>
+      <tr><td class="time">12:30 ~ 13:30</td><td>광화문·경복궁 인근</td><td>중식 (현지 식당)</td></tr>
+      <tr><td class="time">13:30 ~ 16:30</td><td><strong>서울역사박물관</strong></td>
+        <td>
+          · 상설전 「서울의 역사와 도시사」 동선·연출 확인<br>
+          · 기획전·야외전시·분관(경교장 등) 연계 운영 방식 조사<br>
+          · 교육프로그램·관람객 서비스(오디오가이드 등) 점검
+        </td></tr>
+      <tr><td class="time">16:30 ~ 17:00</td><td>숙소 체크인</td><td>객실 입실, 짐 정리</td></tr>
+      <tr><td class="time">17:00 ~ 18:00</td><td>숙소 회의실 / 로비</td><td>1일차 벤치마킹 내용 중간 정리</td></tr>
+      <tr><td class="time">18:00 ~ 20:00</td><td>인근 식당</td><td>석식 및 토의</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Day 2 · 12월 24일 (목) — 종묘 · 귀제</h3>
+  <table>
+    <thead>
+      <tr><th style="width:120px">시간</th><th>장소</th><th>내용</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="time">08:00 ~ 09:00</td><td>숙소</td><td>조식, 체크아웃 및 수하물 보관</td></tr>
+      <tr><td class="time">09:00 ~ 09:30</td><td>숙소 → 종묘</td><td>지하철 1·3·5호선 종로3가역 이동</td></tr>
+      <tr><td class="time">09:30 ~ 12:30</td><td><strong>종묘 (유네스코 세계유산)</strong></td>
+        <td>
+          · 시간제 관람·해설 운영 방식 점검<br>
+          · 세계유산 해설사 운영·관람동선·관람객 질서 관리 사례 확인<br>
+          · 종묘제례악 등 무형유산 연계 콘텐츠 자료 수집
+        </td></tr>
+      <tr><td class="time">12:30 ~ 14:00</td><td>종로·인사동</td><td>중식 및 기념품/간행물 매장 조사</td></tr>
+      <tr><td class="time">14:00 ~ 16:30</td><td>예비 시간</td>
+        <td>
+          · 추가 자료 확보(세종문화회관 재방문 또는 국립현대미술관 서울관 등)<br>
+          · 출장 보고 자료 초안 작성
+        </td></tr>
+      <tr><td class="time">16:30 ~ 17:30</td><td>숙소 → 김포공항</td><td>수하물 회수 후 지하철 5호선 이동</td></tr>
+      <tr><td class="time">17:30 ~ 19:30</td><td>김포공항</td><td>탑승 수속 및 대기</td></tr>
+      <tr><td class="time">19:30 ~ 20:35</td><td>김포 → 제주</td><td>항공 이동 · 귀제</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="targets">
+  <h2>5. 벤치마킹 대상 및 포인트</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>① 세종문화회관</h3>
+      <p style="color:var(--muted); margin-top:-4px">공연·전시 복합 문화시설</p>
+      <ul>
+        <li>공연장(대·M씨어터·체임버홀) 라인업 편성 방식</li>
+        <li>세종미술관 기획전 운영 및 관객 확장 전략</li>
+        <li>시즌제·멤버십·티켓 할인 체계</li>
+        <li>공공 문화재단의 자체 제작 콘텐츠 비중</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>② 종묘</h3>
+      <p style="color:var(--muted); margin-top:-4px">유네스코 세계유산 · 국가유산</p>
+      <ul>
+        <li>시간제·해설사 동반 관람 운영 성과</li>
+        <li>세계유산 보존·활용 균형 사례</li>
+        <li>종묘제례·제례악 등 무형유산 연계</li>
+        <li>외국인 관람객 대응(다국어 해설·안내)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>③ 서울역사박물관</h3>
+      <p style="color:var(--muted); margin-top:-4px">도시 역사 전문 공립 박물관</p>
+      <ul>
+        <li>도시사 중심의 상설전 스토리텔링</li>
+        <li>분관·야외전시(경교장, 공평도시유적전시관 등) 네트워크</li>
+        <li>교육·시민참여 프로그램 구성</li>
+        <li>지역 자원 아카이빙 및 디지털 전시 활용</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>공통 체크포인트</h3>
+      <ul>
+        <li>관람객 동선·사인(wayfinding) 디자인</li>
+        <li>접근성(배리어프리, 다국어, 디지털)</li>
+        <li>SNS·브랜딩·굿즈 등 커뮤니케이션</li>
+        <li>인력 구조(해설사·자원봉사·운영인력)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="budget">
+  <h2>6. 예산(안)</h2>
+  <table>
+    <thead>
+      <tr><th>항목</th><th>산출 기준</th><th>비고</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>항공료</td><td>4인 × 왕복</td><td>출장비 규정 단가 적용</td></tr>
+      <tr><td>숙박비</td><td>2인 1실 × 2실 × 1박</td><td>1인 1박 한도 내</td></tr>
+      <tr><td>식비</td><td>4인 × 2일 × 규정 단가</td><td>조·중·석식</td></tr>
+      <tr><td>교통비</td><td>공항철도·지하철·택시(야간 분산 이동)</td><td>영수증 첨부</td></tr>
+      <tr><td>관람료</td><td>세종문화회관 전시·종묘 입장료 등</td><td>단체 할인 확인</td></tr>
+      <tr><td>자료비</td><td>도록·간행물 등</td><td>사후 보고 자료 활용</td></tr>
+    </tbody>
+  </table>
+  <p style="color:var(--muted); font-size:13px">※ 세부 금액은 출장비 지급 규정 및 공실·요금 확인 후 별도 품의로 확정.</p>
+</section>
+
+<section id="deliverable">
+  <h2>7. 산출물 및 사후 조치</h2>
+  <ul>
+    <li><strong>출장 결과 보고서</strong> — 복귀 후 7일 이내 제출(사진·수집 자료 포함)</li>
+    <li><strong>벤치마킹 요약 카드</strong> — 기관별 1페이지, 시사점·적용 가능 아이디어 중심</li>
+    <li><strong>사내 공유 세미나</strong> — 복귀 2주 내 20~30분 분량 발표</li>
+    <li><strong>자체 사업 적용(안)</strong> — 차년도 사업계획 반영 검토</li>
+  </ul>
+  <div class="callout">
+    <strong>Tip.</strong> 각 방문지에서 가능한 경우 기관 담당자와의 사전 미팅을 요청하면 운영 데이터·실무 노하우 확보에 유리합니다.
+  </div>
+</section>
+
+<footer class="sitefoot">
+  작성: 출장자 대표 · 최종 수정 2026-12-17 · GitHub Pages style template
+</footer>
+
+</div>
+</body>
+</html>
